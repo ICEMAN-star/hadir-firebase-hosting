@@ -1,0 +1,15 @@
+
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.hadir",
+      "sha256_cert_fingerprints": [
+        "3F:5E:43:D1:8E:AF:12:61:8E:1A:D8:3B:03:12:39:75:73:FF:FB:65:F1:1A:CD:E7:D8:EA:3D:99:F6:CB:45:2D"
+      ]
+    }
+  }
+]
